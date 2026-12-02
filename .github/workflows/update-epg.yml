@@ -27,7 +27,7 @@ jobs:
 
       - name: Grab EPG
         # Cambia --channels=custom.channels.xml por --sites=ejemplo.com si quieres bajar un sitio entero
-        run: npm run grab --- --sites=directv.com.ar --output=guide.xml --maxConnections=2
+        run: npm run grab --- --channels=sites/mi.tv/mi.tv_ar.channels.xml --output=guide.xml --maxConnections=2
 
       - name: Commit and push guide.xml
         run: |
